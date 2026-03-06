@@ -1,0 +1,7 @@
+/client/.agents/skills
+/client/.claude
+/client/docs
+client/components/brain/debug.log
+client/components/landing/debug.log
+client/debug.log
+client/app/debug.log

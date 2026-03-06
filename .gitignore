@@ -1,0 +1,7 @@
+node_modules/
+.next/
+*/node_modules/
+.venv/
+.venv312/
+*.csv
+.env
